@@ -1,4 +1,5 @@
 # Eventspace - Projektiplaan
+Projekti eesmärk on luua veebileht, mis oma olemuselt sarnaneks AirBnB-ga, kuid on spetsialiseerunud ürituste/pidude korraldamiseks mõeldud ruumide rentimisega. Meie kasutajateks oleksid üheltpoolt inimesed, kellel on ruume, mida rentida ning teisalt inimesed, kes soovivad ruume rentida. Lõpp tulemuseks oleks veebileht, kus klient saaks otsida vastavalt oma asukohale ja ürituse kategooriale sobiv rendipind.
 
 ### Tehnoloogiad:
 * Back-end: Spring Boot
