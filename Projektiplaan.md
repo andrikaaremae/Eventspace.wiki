@@ -6,6 +6,10 @@
 * Andmebaas: MySQL
 
 ## Esimene iteratsioon -
+* Turuanalüüs, konkurentide leidmine
+* UI mockup
+* Asukoha otsingu sooritamine
+* Rentimispinna kategooriate kuvamine
 
 ## Teine iteratsioon - 
 
