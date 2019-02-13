@@ -7,11 +7,15 @@
 
 ## Esimene iteratsioon -
 * Turuanalüüs, konkurentide leidmine
-* UI mockup
+* UI mockup ja selle realiseerimine
+* Kuulutuste lisamine ja kustutamine
 * Asukoha otsingu sooritamine
 * Rentimispinna kategooriate kuvamine
 
 ## Teine iteratsioon - 
+* Registreerimine ja sisselogimine
+* Kuulutuste muutmine
+* Kuulutuste hindamine
 
 ## Kolmas iteratsioon - 
 
