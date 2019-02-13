@@ -9,6 +9,7 @@ Projekti eesmärk on luua veebileht, mis oma olemuselt sarnaneks AirBnB-ga, kuid
 ## Esimene iteratsioon -
 * Turuanalüüs, konkurentide leidmine
 * UI mockup ja selle realiseerimine
+* Andmebaas
 * Kuulutuste lisamine ja kustutamine
 * Asukoha otsingu sooritamine
 * Rentimispinna kategooriate kuvamine
@@ -17,9 +18,11 @@ Projekti eesmärk on luua veebileht, mis oma olemuselt sarnaneks AirBnB-ga, kuid
 * Registreerimine ja sisselogimine (Spring Security)
 * Kuulutuste muutmine
 * Kuulutuste hindamine
+* Testid
 
 ## Kolmas iteratsioon - 
 * E-posti teated (Spring Email)
+* Koodi refaktoreerimine
 * UI parandused
 
 ## Lean printsiibid
