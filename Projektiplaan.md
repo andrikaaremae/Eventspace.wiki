@@ -13,11 +13,13 @@
 * Rentimispinna kategooriate kuvamine
 
 ## Teine iteratsioon - 
-* Registreerimine ja sisselogimine
+* Registreerimine ja sisselogimine (Spring Security)
 * Kuulutuste muutmine
 * Kuulutuste hindamine
 
 ## Kolmas iteratsioon - 
+* E-posti teated (Spring Email)
+* UI parandused
 
 ## Lean printsiibid
 * Eliminate waste
