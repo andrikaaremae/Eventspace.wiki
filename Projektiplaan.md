@@ -16,3 +16,8 @@
 ## Kolmas iteratsioon - 
 
 ## Lean printsiibid
+* Eliminate waste
+* Decide as late as possible
+* Empower the team
+* Amplify learning
+* See the whole
