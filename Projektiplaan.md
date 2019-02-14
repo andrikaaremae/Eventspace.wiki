@@ -14,6 +14,13 @@ Projekti eesmärk on luua veebileht, mis oma olemuselt sarnaneks AirBnB-ga, kuid
 * Asukoha otsingu sooritamine
 * Rentimispinna kategooriate kuvamine
 
+## Kasutajalood:
+1. Kliendina (rentnikuna) soovin leida endale lähedal olevad rendipinnad.
+2. Kliendina (rentnikuna) soovin valida rendipinda vastavalt korraldatava ürituse formaadile.
+3. Kliendina (rentnikuna) soovin leida hea hinna-kvaliteedi suhtega üüripinda.
+4. Rendipinna pakkujana soovin teenida tulu oma kinnisvara lühiajalise üritusteks väljarentimisega.
+5. Rendipinna pakkujana soovin kategoriseerida oma pakutavad rendipinda.
+
 ## Teine iteratsioon - 
 * Registreerimine ja sisselogimine (Spring Security)
 * Kuulutuste muutmine
