@@ -26,10 +26,19 @@ Projekti eesmärk on luua veebileht, mis oma olemuselt sarnaneks AirBnB-ga, kuid
 * Kuulutuste hindamine
 * Testid
 
+**Kasutajalood:**
+1. Kliendina (rentnikuna) soovin näha võimalike üürimispindade hinnanguid.
+2. Kliendina (rentnikuna) soovin peale rendipinna kasutamist seda hinnata.
+3. Rendipinna pakkujana soovin, et kliendid saaksid minu üüripinda hinnata.
+
 ## Kolmas iteratsioon - 
 * E-posti teated (Spring Email)
 * Koodi refaktoreerimine
 * UI parandused
+
+**Kasutajalood:**
+1. Kliendina (rentnikuna) soovin vajalikku infot oma e-mailile.
+2. Rendipinna pakkujana soovin saada vajalikku infot e-mailile.
 
 ## Lean printsiibid
 * Eliminate waste
