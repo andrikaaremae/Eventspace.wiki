@@ -15,4 +15,4 @@ Tiimiliikmete rollid kujunesid järgmiselt:
 
 Üldiselt meil kindlaid rolle pole, kuna keegi meist pole nii kogenud, et tegeleks ainult ühe kindla asjaga. Koos tehes saime üksteise käest nõu küsida ja tundub, et selline koostöötamine sobib meie tiimile rohkem.
 
-Järgmiseks iteratsiooniks peame kindlasti valmis saama esmeses iteratsioonis plaanitud, kuid tegemata jäänud punktid ning lisaks järgmiseks iteratsiooniks plaanitu.
+Järgmiseks iteratsiooniks peame kindlasti valmis saama esimeses iteratsioonis plaanitud, kuid tegemata jäänud punktid ning lisaks järgmiseks iteratsiooniks plaanitu.
