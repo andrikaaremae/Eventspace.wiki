@@ -7,7 +7,6 @@ Projekti eesmärk on luua veebileht, mis oma olemuselt sarnaneks AirBnB-ga, kuid
 * Andmebaas: H2
 
 ## Esimene iteratsioon -
-* Turuanalüüs, konkurentide leidmine
 * UI mockup ja selle realiseerimine
 * Andmebaas
 * Kuulutuste lisamine ja kustutamine
