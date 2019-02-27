@@ -24,6 +24,7 @@ Projekti eesmärk on luua veebileht, mis oma olemuselt sarnaneks AirBnB-ga, kuid
 * Registreerimine ja sisselogimine (Spring Security)
 * Kuulutuste muutmine
 * Kuulutuste hindamine
+* Kuulutuse broneerimine kliendi poolt
 * Testid
 
 **Kasutajalood:**
