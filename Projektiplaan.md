@@ -4,7 +4,7 @@ Projekti eesmärk on luua veebileht, mis oma olemuselt sarnaneks AirBnB-ga, kuid
 ### Tehnoloogiad:
 * Back-end: Spring Boot
 * Front-end: Vue.js
-* Andmebaas: HSQLDB
+* Andmebaas: H2
 
 ## Esimene iteratsioon -
 * Turuanalüüs, konkurentide leidmine
