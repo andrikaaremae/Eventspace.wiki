@@ -15,4 +15,10 @@ Tiimiliikmete rollid kujunesid järgmiselt:
 
 Üldiselt meil kindlaid rolle pole, kuna keegi meist pole nii kogenud, et tegeleks ainult ühe kindla asjaga. Koos tehes saime üksteise käest nõu küsida ja tundub, et selline koostöötamine sobib meie tiimile rohkem.
 
-Järgmiseks iteratsiooniks peame kindlasti valmis saama esimeses iteratsioonis plaanitud, kuid tegemata jäänud punktid ning lisaks järgmiseks iteratsiooniks plaanitu.
+Järgmiseks iteratsiooniks peame kindlasti valmis saama esimeses iteratsioonis plaanitud punktid, mis jäid tegemata ning lisaks järgmiseks iteratsiooniks plaanitu.
+* Registreerimine ja sisselogimine (Spring Security)
+* Kuulutuste muutmine
+* Kuulutuste hindamine
+* Kuulutuse broneerimine kliendi poolt
+* Testid
+
