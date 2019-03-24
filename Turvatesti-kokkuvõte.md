@@ -1,2 +1,7 @@
-Oma rakenduse turvalisust testides proovisime teha sql ja xss injectione. Testide tulemus oli positiivne. Kuna kasutame oma rakenduses andmebaasiga suhtlemiseks ainult JPA, siis teeb see sql injectioni meie rakenduses võimatuks. Kaitstud on meie rakendus ka xss injectioni eest. Selle eest kannab hoolt vue.js. 
+Oma rakenduse turvalisust testides proovisime teha SQL ja XSS injectione. Testide tulemus oli positiivne. 
+# SQL injection
+Kuna kasutame oma rakenduses andmebaasiga suhtlemiseks ainult JPA, siis teeb see SQL injectioni meie rakenduses võimatuks. 
+# XSS injection
+Kaitstud on meie rakendus ka XSS injectioni eest. Selle eest kannab hoolt Vue.js. 
+# Äriloogika
 Lisaks injection testile vaatasime turvalisust silmas pidades kogu rakenduse kriitilise pilguga üle. Selgus, et andmebaasis on meie kasutajate paroolid hashitud, kuid ligipääs teiste kasutajate andmetele ei ole veel piiratud. Seega kokkuvõtteks saime teada, et tegeleda tuleb meil sellega, et kasutaja andmed oleksid piiratud nii, et igaüks saaks ligipääsu ainult enda andmetele.
