@@ -4,7 +4,7 @@
 * Registreerimine ja sisselogimine (Spring Security)
 * Kuulutuste muutmine ja kustutamine
 * Kuulutuste hindamine
-* _Kuulutuse broneerimine kliendi poolt__
+* _Kuulutuse broneerimine kliendi poolt
 * _Asukoha kaudu otsingu sooritamine_
 * _Rentimispinna kategooriate järgi kuvamine_
 * Testid
