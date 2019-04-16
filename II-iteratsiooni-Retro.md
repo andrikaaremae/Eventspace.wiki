@@ -1,5 +1,6 @@
 # Continue doing
-* Plaani järgimine ja muutustega kohanemine
+* Plaani järgimine
+* Vajadusel plaanis muutustega kohanemine
 * Iganädalased kokkusaamised 
 
 # Stop doing
