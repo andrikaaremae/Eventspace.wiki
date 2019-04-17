@@ -1,7 +1,7 @@
 # Continue doing
 * Plaani järgimine
 * Vajadusel plaanis muutustega kohanemine
-* Iganädalased kokkusaamised 
+
 
 # Stop doing
 * Lihtsalt tegemine, ehk tuleb luua kindlad eesmärgid ja ülesanded
