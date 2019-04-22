@@ -21,7 +21,7 @@ Kolmandas iteratsioonis alustasime vigade parandamisega (commit'ide kommentaarid
 4. Bookingule lisatud customer, kelle nimele broneering on tehtud.
 
 **Probleemid:**
-1. Pildi lisamine hetkel ainult URL kaudu. Ei ole saanud hakkama pildi otse andmebaasi lisamisega.
+1. Pildi lisamine hetkel ainult URL kaudu. Ei ole saanud hakkama pildi otse andmebaasi lisamisega. Hetkel igal kuulutusel ainult üks pilt.
 2. Rakenduse käivitamisel admini otse andmebaasi lisamine.
 
 **Edasine töö:**
