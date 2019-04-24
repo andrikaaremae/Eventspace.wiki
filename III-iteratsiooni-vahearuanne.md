@@ -23,8 +23,10 @@ Kolmandas iteratsioonis alustasime vigade parandamisega (commit'ide kommentaarid
 **Probleemid:**
 1. Pildi lisamine hetkel ainult URL kaudu. Ei ole saanud hakkama pildi otse andmebaasi lisamisega. Hetkel igal kuulutusel ainult üks pilt.
 2. Rakenduse käivitamisel admini otse andmebaasi lisamine.
+3. AWS rakendamine
 
 **Edasine töö:**
 1) Koodi refaktoorimine
 2) Disaini parandamine
 3) Seni leitud vigade parandamine ja samaaegselt ka uute ideede raliseerimine.
+4) AWS kasutamine
