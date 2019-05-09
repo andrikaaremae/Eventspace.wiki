@@ -10,6 +10,7 @@ Kolmanda iteratsiooni lõpuks oleme jõudnud valmis rakenduse prototüübi, mill
 4. Disain
 5. Broneerimise funktsionaalsusega tegelemine
 6. Meetod kategooriate/linnade otsimiseks, linna järgi otsimise funktsionaalsuse muutmine
+7. Searchi funktsionaalsuse viimine back-end'i
 
 **Andri:**
 1. Refaktoorimine, komponentide paigutamine kaustadesse
