@@ -4,7 +4,7 @@ Kolmanda iteratsiooni lõpuks oleme jõudnud valmis rakenduse prototüübi, mill
 
 **Artjom:**
 1. Muudetud testide nimed, http://localhost:8080 viidud confi
-2. Riiki ja maakonna kuvamine API'st
+2. Riigi ja maakonna kuvamine API'st
 3. Autoriseerimise eranditega tegelemine
 4. Sisselogimise ja kasutaja autoriseemisega kaasnevate vigadega tegelemine
 4. Disain
