@@ -1,6 +1,6 @@
 # Heatmapid
 
-Tootetesti viisime läbi veebileheküljel EyesDecide. Testimiseks valisime 5 tuttavat, kes said rakendust proovida ning kasutada. Silmade jälgimiseks kasutasime arvuti veebikaamerat.
+Tootetesti viisime läbi veebileheküljel EyesDecide. A/A Testimiseks valisime 6 tuttavat, kes said rakendust proovida ning kasutada. Silmade jälgimiseks kasutasime arvuti veebikaamerat.
 
 ![](https://www.upload.ee/image/9936732/Home.jpg)
 
