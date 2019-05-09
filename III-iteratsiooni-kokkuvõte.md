@@ -32,3 +32,4 @@ Kolmanda iteratsiooni lõpuks oleme jõudnud valmis rakenduse prototüübi, mill
 1. Pildi lisamine hetkel ainult URL kaudu. Ei ole saanud hakkama pildi otse andmebaasi lisamisega. Hetkel igal kuulutusel ainult üks pilt.
 2. Rakenduse käivitamisel admini otse andmebaasi lisamine.
 3. Bookingus poolik lahendus kuupäevade järgi broneerimisel (hetkel võimalik samal kuupäeval broneerida)
+4. Frontend (https://s3.amazonaws.com/eventspace2/index.html) ja backend (http://3.87.228.148:8080) ei suhtle omavahel (tõenäoliselt puudub SSL serftifikaat)
