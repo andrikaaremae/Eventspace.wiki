@@ -1,4 +1,4 @@
-# Vahearuanne
+
 
 Kolmanda iteratsiooni lõpuks oleme jõudnud valmis rakenduse prototüübi, millel on olemas põhifunktsionaalsus, kuid mis vajaks veel mõningast arendamist.
 
